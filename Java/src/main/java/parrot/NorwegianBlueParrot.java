@@ -10,11 +10,11 @@ public class NorwegianBlueParrot extends Parrot{
         this.isNailed = isNailed;
     }
 
-    public double getVoltage() {
+    private double getVoltage() {
         return voltage;
     }
 
-    public boolean isNailed() {
+    private boolean isNailed() {
         return isNailed;
     }
 
