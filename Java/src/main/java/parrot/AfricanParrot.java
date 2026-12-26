@@ -21,4 +21,8 @@ public class AfricanParrot extends Parrot{
     private int getNumberOfCoconuts() {
         return numberOfCoconuts;
     }
+
+    private double getLoadFactor() {
+        return 9.0;
+    }
 }
