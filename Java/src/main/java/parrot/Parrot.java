@@ -25,15 +25,20 @@ public class Parrot {
     public static Parrot create(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
         return switch (type) {
             case EUROPEAN -> new EuropeanParrot(type, numberOfCoconuts, voltage, isNailed);
+            case AFRICAN -> new AfricanParrot(type, numberOfCoconuts, voltage, isNailed);
             default -> new Parrot(type, numberOfCoconuts, voltage, isNailed);
         };
+    }
+
+    public int getNumberOfCoconuts() {
+        return numberOfCoconuts;
     }
 
     protected double getBaseSpeed(double voltage) {
         return Math.min(24.0, voltage * getBaseSpeed());
     }
 
-    private double getLoadFactor() {
+    protected double getLoadFactor() {
         return 9.0;
     }
 
