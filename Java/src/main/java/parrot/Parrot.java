@@ -26,12 +26,20 @@ public class Parrot {
         return switch (type) {
             case EUROPEAN -> new EuropeanParrot(type, numberOfCoconuts, voltage, isNailed);
             case AFRICAN -> new AfricanParrot(type, numberOfCoconuts, voltage, isNailed);
-            default -> new Parrot(type, numberOfCoconuts, voltage, isNailed);
+            case NORWEGIAN_BLUE -> new NorwegianBlueParrot(type, numberOfCoconuts, voltage, isNailed);
         };
     }
 
     public int getNumberOfCoconuts() {
         return numberOfCoconuts;
+    }
+
+    public double getVoltage() {
+        return voltage;
+    }
+
+    public boolean isNailed() {
+        return isNailed;
     }
 
     protected double getBaseSpeed(double voltage) {
