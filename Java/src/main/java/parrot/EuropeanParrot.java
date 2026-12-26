@@ -2,9 +2,7 @@ package parrot;
 
 public class EuropeanParrot extends Parrot {
 
-    public EuropeanParrot() {
-        super();
-    }
+    public EuropeanParrot() {    }
 
     @Override
     public String getCry() {
