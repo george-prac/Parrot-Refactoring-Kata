@@ -8,7 +8,7 @@ class ParrotTest {
 
     @Test
     void getSpeedOfEuropeanParrot() {
-        Parrot parrot = new EuropeanParrot( 0, 0, false);
+        Parrot parrot = new EuropeanParrot();
         assertEquals(12.0, parrot.getSpeed(), 0.0);
     }
     @Test
@@ -49,7 +49,7 @@ class ParrotTest {
 
     @Test
     void getCryOfEuropeanParrot() {
-        Parrot parrot = new EuropeanParrot( 0, 0, false);
+        Parrot parrot = new EuropeanParrot();
         assertEquals("Sqoork!", parrot.getCry());
     }
 

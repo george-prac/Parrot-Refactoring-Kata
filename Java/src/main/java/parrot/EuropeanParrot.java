@@ -6,6 +6,10 @@ public class EuropeanParrot extends Parrot {
         super(numberOfCoconuts, voltage, isNailed);
     }
 
+    public EuropeanParrot() {
+        super();
+    }
+
     @Override
     public String getCry() {
         return "Sqoork!";
