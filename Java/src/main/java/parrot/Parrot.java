@@ -22,7 +22,14 @@ public class Parrot {
         };
     }
 
-    private double getBaseSpeed(double voltage) {
+    public static Parrot create(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
+        return switch (type) {
+            case EUROPEAN -> new EuropeanParrot(type, numberOfCoconuts, voltage, isNailed);
+            default -> new Parrot(type, numberOfCoconuts, voltage, isNailed);
+        };
+    }
+
+    protected double getBaseSpeed(double voltage) {
         return Math.min(24.0, voltage * getBaseSpeed());
     }
 
@@ -30,7 +37,7 @@ public class Parrot {
         return 9.0;
     }
 
-    private double getBaseSpeed() {
+    protected double getBaseSpeed() {
         return 12.0;
     }
 
