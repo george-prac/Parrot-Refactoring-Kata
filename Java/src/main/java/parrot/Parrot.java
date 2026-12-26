@@ -2,12 +2,10 @@ package parrot;
 
 public abstract class Parrot {
 
-    private int numberOfCoconuts;
     private double voltage;
     private boolean isNailed;
 
     protected Parrot(int numberOfCoconuts, double voltage, boolean isNailed) {
-        this.numberOfCoconuts = numberOfCoconuts;
         this.voltage = voltage;
         this.isNailed = isNailed;
     }
@@ -16,10 +14,6 @@ public abstract class Parrot {
     }
 
     public abstract double getSpeed();
-
-    public int getNumberOfCoconuts() {
-        return numberOfCoconuts;
-    }
 
     public double getVoltage() {
         return voltage;

@@ -2,8 +2,10 @@ package parrot;
 
 public class AfricanParrot extends Parrot{
 
-    public AfricanParrot(int numberOfCoconuts, double voltage, boolean isNailed) {
-        super(numberOfCoconuts, voltage, isNailed);
+    private final int numberOfCoconuts;
+
+    public AfricanParrot(int numberOfCoconuts) {
+        this.numberOfCoconuts = numberOfCoconuts;
     }
 
     @Override
@@ -14,5 +16,9 @@ public class AfricanParrot extends Parrot{
     @Override
     public double getSpeed() {
         return Math.max(0, getBaseSpeed() - getLoadFactor() * getNumberOfCoconuts());
+    }
+
+    private int getNumberOfCoconuts() {
+        return numberOfCoconuts;
     }
 }
